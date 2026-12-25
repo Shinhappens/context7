@@ -1,5 +1,19 @@
 # @upstash/context7-mcp
 
+## 4.10.0
+
+### Minor Changes
+
+- abd1e4b: The experimental `grep-code` tool accepts up to 100 lines for `-A`, `-B` and `-C`, and `ctx7 code -C` accepts up to 100 for a grep, instead of 10. The API must accept more than 10 lines first: Context7 Cloud and any custom `CONTEXT7_API_URL`.
+- f7c1049: Match the file lists of ripgrep 15.1 for every `type` of `grep-code`, add the types `sh`, `toml`, `html`, `css` and `vue`, and accept the argument names of other agents' grep tools, flags sent as text, and lists of globs.
+
+### Patch Changes
+
+- bcba361: Show the native sign-in prompt in the Claude Code CLI (2.1.349 and later) when an anonymous caller reaches the hosted monthly limit.
+- 6bbb0fa: Start sign-in in GitHub Copilot CLI when an anonymous caller reaches the hosted monthly limit.
+- c8bbefa: The hosted server logs the argument names, never the values, of an experimental code tool call that it refuses.
+- 3408924: The experimental `read-code` tool accepts a line range in `file_path` together with a different `limit`. It reads the shorter of the two and says so, instead of refusing the call. Its description now states the 8,000-character limit of a read without a line range.
+
 ## 4.9.19
 
 ### Patch Changes
